@@ -1,5 +1,7 @@
-export const VERSION='V1.1.0.6-TEST';
+export const VERSION='V1.1.0.8-TEST';
 export const updates=[
+["V1.1.0.8-TEST","05.12.2026","Sandbox Update-Reparatur",["Versionsvergleich unterstützt TEST-Suffix; Release-Datei und Versionshistorie synchronisiert."]],
+["V1.1.0.7-TEST","05.12.2026","Kalender und Probenabstimmung",["Separate Aktionskacheln, vollbreite Probenagenda und exakt vier Zusagen."]],
 ["V1.1.0.6","04.12.2026","Kompakter Dashboard-Header",["Persönliche Begrüßung mit V-Icon und Instrumentenlogo, Social-Links in derselben Zeile, reduzierte Abstände."]],
 ["V1.1.0.5","04.12.2026","Kalender Layoutkorrektur",["Wiederholungseinstellungen erscheinen zwischen Wiederholen und Ganztägig."]],
 ["V1.1.0.4","04.12.2026","Aufgeräumte Navigation",["Online-Anzeige nur auf Dashboard; Kontoleiste ausgeblendet; Abmelden und Profil löschen im privaten Profil."]],
