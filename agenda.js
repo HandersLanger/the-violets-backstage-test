@@ -7,13 +7,13 @@ export function rehearsalActive(e,now=new Date()){
  if(e.openEnd||e.allDay||!e.end||e.end==='24:00')end.setDate(end.getDate()+1);else{const [h,m]=e.end.split(':').map(Number);end.setHours(h,m)}
  return now>=start&&now<end;
 }
-export function agendaPanel(root,e,rows,db,user,members,open){
+export function agendaPanel(root,e,rows,db,user,members,open,preview=false){
  if(!rows.length)return;
  const p=el('section','',root);p.className='panel';p.style.cssText='padding:18px;border:2px solid #e0bb32;margin:10px 0';
  const key='violets-agenda:'+user.uid+':'+e.id;let folded=false;try{folded=localStorage.getItem(key)==='1'}catch{}
  const draw=()=>{p.replaceChildren();el('small','● REHEARSAL IN PROGRESS',p).style.color='#e0bb32';el('h2',"LET’S TALK ABOUT …",p).style.color='#e0bb32';el('p',rows.filter(r=>r.done).length+' / '+rows.length+' erledigt',p);
- if(!folded)for(const r of rows){const l=el('label','',p);l.style.cssText='display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #80517f';const c=el('input','',l);c.type='checkbox';c.checked=!!r.done;const t=el('span',r.body,l);t.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;hyphens:auto;word-break:normal;min-width:0;'+(r.done?'text-decoration:line-through':'');c.onchange=async()=>{c.disabled=true;try{await updateDoc(doc(db,'rehearsalAgenda',r.id),{done:c.checked,updatedAt:serverTimestamp()})}catch(err){c.checked=!c.checked;alert('Speichern fehlgeschlagen: '+err.code)}finally{c.disabled=false}}}
- button(folded?'Agenda wieder öffnen':'🤘 Done!',p,()=>{folded=!folded;try{localStorage.setItem(key,folded?'1':'0')}catch{}draw()});if(!folded)button('Themen bearbeiten',p,open);
+ if(!folded)for(const r of rows){const l=el('label','',p);l.style.cssText='display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #80517f';const c=el('input','',l);c.type='checkbox';c.checked=!!r.done;const t=el('span',r.body,l);t.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;hyphens:auto;word-break:normal;min-width:0;'+(r.done?'text-decoration:line-through':'');c.onchange=async()=>{if(preview){r.done=c.checked;draw();return}c.disabled=true;try{await updateDoc(doc(db,'rehearsalAgenda',r.id),{done:c.checked,updatedAt:serverTimestamp()})}catch(err){c.checked=!c.checked;alert('Speichern fehlgeschlagen: '+err.code)}finally{c.disabled=false}}}
+ button(folded?'Agenda wieder öffnen':'🤘 Done!',p,()=>{folded=!folded;try{localStorage.setItem(key,folded?'1':'0')}catch{}draw()});if(!folded&&!preview)button('Themen bearbeiten',p,open);if(preview)button('Testansicht beenden',p,open);
  };draw();
 }
 export function openAgenda(db,user,e){
