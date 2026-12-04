@@ -1,5 +1,7 @@
-export const VERSION='V1.1.0.14-TEST';
+export const VERSION='V1.1.0.15-TEST';
 export const updates=[
+["V1.1.0.15-TEST","05.12.2026","Probenplanung Feinschliff",["Farbige Kalenderlegende; Rehearsal Check ausschließlich per Benachrichtigung öffnen."]],
+["V1.1.0.14-TEST","05.12.2026","Probenplanung",["Neues Layout mit Kalenderkacheln, Verfügbarkeit, Bandübersicht und Rücksetzfunktionen."]],
 ["V1.1.0.13-TEST","05.12.2026","Agenda Layout",["Dunkles Eingabefeld, seitliche zentrierte Aktionsbuttons und deutsche Silbentrennung."]],
 ["V1.1.0.12-TEST","05.12.2026","Calendar Jump",["Automatisch zur geöffneten Terminkarte unter dem Kalender scrollen."]],
 ["V1.1.0.11-TEST","05.12.2026","Rehearsal Shortcut",["Probentermin öffnet direkt den Kalender mit ausgewähltem Tag und ausgeklappten Details; separate Dashboard-Gesprächskachel entfernt."]],
