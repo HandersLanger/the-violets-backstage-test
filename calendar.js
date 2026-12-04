@@ -1,4 +1,4 @@
-import {openAgenda} from './agenda.js?v=1.1.0.0';
+import {openAgenda} from './agenda.js?v=1.1.0.9';
 import {collection,onSnapshot,addDoc,updateDoc,deleteDoc,doc,serverTimestamp,writeBatch,setDoc} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 let stop=()=>{}, month=new Date(), selected='', events=[], view='month', alive=0, stopMembers=()=>{},stopRSVP=()=>{};
 const types={rehearsal:'Probe',gig:'Konzert',studio:'Studio',other:'Sonstiges'};
