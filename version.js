@@ -1,5 +1,6 @@
-export const VERSION='V1.1.0.16-TEST';
+export const VERSION='V1.1.0.17-TEST';
 export const updates=[
+["V1.1.0.17-TEST","05.12.2026","Agenda Test Fix",["Dashboard nach Aktivierung der Testagenda ausdrücklich neu rendern."]],
 ["V1.1.0.16-TEST","05.12.2026","Live Agenda Test",["Lokale Simulation einer laufenden Probe mit Gesprächsagenda im Test Control Center."]],
 ["V1.1.0.15-TEST","05.12.2026","Probenplanung Feinschliff",["Farbige Kalenderlegende; Rehearsal Check ausschließlich per Benachrichtigung öffnen."]],
 ["V1.1.0.14-TEST","05.12.2026","Probenplanung",["Neues Layout mit Kalenderkacheln, Verfügbarkeit, Bandübersicht und Rücksetzfunktionen."]],
