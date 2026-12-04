@@ -1,4 +1,4 @@
-export const VERSION='V1.1.0.13-TEST';
+export const VERSION='V1.1.0.14-TEST';
 export const updates=[
 ["V1.1.0.13-TEST","05.12.2026","Agenda Layout",["Dunkles Eingabefeld, seitliche zentrierte Aktionsbuttons und deutsche Silbentrennung."]],
 ["V1.1.0.12-TEST","05.12.2026","Calendar Jump",["Automatisch zur geöffneten Terminkarte unter dem Kalender scrollen."]],
