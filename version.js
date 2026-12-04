@@ -1,5 +1,6 @@
-export const VERSION='V1.1.0.12-TEST';
+export const VERSION='V1.1.0.13-TEST';
 export const updates=[
+["V1.1.0.13-TEST","05.12.2026","Agenda Layout",["Dunkles Eingabefeld, seitliche zentrierte Aktionsbuttons und deutsche Silbentrennung."]],
 ["V1.1.0.12-TEST","05.12.2026","Calendar Jump",["Automatisch zur geöffneten Terminkarte unter dem Kalender scrollen."]],
 ["V1.1.0.11-TEST","05.12.2026","Rehearsal Shortcut",["Probentermin öffnet direkt den Kalender mit ausgewähltem Tag und ausgeklappten Details; separate Dashboard-Gesprächskachel entfernt."]],
 ["V1.1.0.10-TEST","05.12.2026","Rehearsal Dashboard Feinschliff",["Datum und Uhrzeit prominent; Gesprächskachel kompakter und dezenter."]],
