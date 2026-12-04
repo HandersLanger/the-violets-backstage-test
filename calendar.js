@@ -9,8 +9,8 @@ const key=d=>dateKey(d.getFullYear(),d.getMonth(),d.getDate());
 const plus=(k,n)=>{const d=new Date(k+'T12:00:00');d.setDate(d.getDate()+n);return key(d)};
 const covers=(e,k)=>e.date<=k&&(e.endDate||e.date)>=k;
 export function closeCalendar(){alive++;stop();stopMembers();stopRSVP();stop=stopMembers=stopRSVP=()=>{}}
-export function showCalendar(root,db,user){
- closeCalendar();const token=alive;events=[];let members=[],responses=[],expanded=new Set(),lastTap='',lastTapAt=0,modal=null;
+export function showCalendar(root,db,user,target=null){
+ closeCalendar();const token=alive;events=[];let members=[],responses=[],expanded=new Set(),lastTap='',lastTapAt=0,modal=null;if(target?.date){selected=target.date;month=new Date(target.date+'T12:00:00');if(target.id)expanded.add(target.id)}
  const el=(tag,txt,parent=root)=>{const n=document.createElement(tag);n.textContent=txt;parent.append(n);return n};
  function render(){window.backWithin=null;
  if(token!==alive)return;root.replaceChildren();el('h2','Kalender');view='month';const add=el('button','');add.className='panel';add.style.cssText='display:grid;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;gap:12px;width:100%;text-align:left;padding:14px;background:#51204f;border:1px solid #99518e;border-radius:12px;margin:0 0 16px;color:#d5b331';const mark=el('span','',add);mark.style.cssText='display:grid;place-items:center;width:44px;height:44px;background:#d5b331;color:#211322;border-radius:9px';mark.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg>';const words=el('span','',add);el('strong','Termin erstellen',words).style.display='block';el('small','Probe, Konzert, Studio & mehr',words).style.cssText='display:block;color:#e4c9e2;font-weight:400;margin-top:3px';el('span','›',add).style.fontSize='1.6rem';add.onclick=()=>editor();
