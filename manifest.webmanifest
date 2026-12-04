@@ -1,0 +1,19 @@
+{
+  "name": "The Violets Backstage Sandbox",
+  "short_name": "Violets TEST",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#190e20",
+  "theme_color": "#351639",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./"
+}
