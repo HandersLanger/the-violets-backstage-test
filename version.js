@@ -1,5 +1,6 @@
-export const VERSION='V1.1.0.10-TEST';
+export const VERSION='V1.1.0.11-TEST';
 export const updates=[
+["V1.1.0.11-TEST","05.12.2026","Rehearsal Shortcut",["Probentermin öffnet direkt den Kalender mit ausgewähltem Tag und ausgeklappten Details; separate Dashboard-Gesprächskachel entfernt."]],
 ["V1.1.0.10-TEST","05.12.2026","Rehearsal Dashboard Feinschliff",["Datum und Uhrzeit prominent; Gesprächskachel kompakter und dezenter."]],
 ["V1.1.0.9-TEST","05.12.2026","Ready to make some noise",["Dashboard und Gesprächsagenda neu gestaltet; chronologische Abstimmungswarteschlange."]],
 ["V1.1.0.8-TEST","05.12.2026","Sandbox Update-Reparatur",["Versionsvergleich unterstützt TEST-Suffix; Release-Datei und Versionshistorie synchronisiert."]],
